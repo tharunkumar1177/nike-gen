@@ -440,3 +440,18 @@ before answering.
 
 Your `AGENTS.md` sends documentation and web research to the `researcher` subagent. If you want Context7 in that workflow, it fits best as a tool `researcher` (and `architect`) use when checking library APIs and versions. That would mean mentioning it in their files under `.cursor/agents/`. The remote option also fits your "nothing runs locally" rule, since no local process is involved.
 
+
+
+
+
+
+Check whether all the branch commits are in the main
+
+
+- Just check whether the code is compiling in CI; no need to download the rendered video file
+
+- Never write the brand word (N-I-K-E, any case) in code, files, names, or commits.
+
+
+The main agent follows `.cursor/orchestrator.md`; if you are the main agent and haven't received it this session, read it before acting. Subagents ignore it and follow their own file in `.cursor/agents/`.
+

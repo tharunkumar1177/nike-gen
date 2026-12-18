@@ -1,0 +1,32 @@
+---
+description: How to search and read the gitignored decompiled reference app in references/
+alwaysApply: false
+---
+
+# Decompiled reference code
+
+`references/` (the decompiled app in `references/decompiled/` and the screenshots in `references/*.jpg`) is listed in `.gitignore`. Tools that respect ignore files return nothing for it, so an empty result there does not mean the code is missing.
+
+## Searching
+
+- Do not use the Grep or Glob tools on `references/`; they return 0 matches.
+- Search with `rg` in the Shell, always passing `--no-ignore` and always scoping to `references/` so other ignored files are never touched:
+
+```
+  rg --no-ignore -n "BluetoothHidDevice" references/decompiled
+  rg --no-ignore -l "setReport" references/decompiled/sources
+  rg --no-ignore --files references/decompiled | rg "ClassicHidService"
+```
+
+- To list a directory, use `Get-ChildItem references/decompiled/... -Recurse`.
+- Never run `--no-ignore` searches from the repository root.
+
+## Reading
+
+- Open files directly with the Read tool by absolute path, for example
+  `$HOME\<workspace>\references\decompiled\sources\io\appground\blehid\ClassicHidService.java`.
+- Obfuscated classes live in `sources/defpackage/` (for example `c90.java`, `e10.java`); find them by searching for the platform APIs or string constants they use, not by class name.
+
+## Git
+
+- Never stage, commit, or un-ignore anything under `references/`.
