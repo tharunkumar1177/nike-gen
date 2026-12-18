@@ -20,5 +20,4 @@ The main agent follows `.cursor/orchestrator.md`; if you are the main agent and 
 - Production-grade code only. No mocks or placeholder data.
 
 ### Documentation
-- Manage context with the `blueprints` skill.
 - Never use GitHub Actions run IDs as verification status in blueprints.
