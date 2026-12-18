@@ -123,7 +123,12 @@ Motion: drop-ins 18 frames ease-out cubic, arrows draw 20 frames, bars grow 24 f
 
 - [x] Scope
 - [x] Research
-- [x] Design (narration to be reworded for the corrections before build)
-- [ ] Build
-- [ ] CI green
+- [x] Design
+- [x] Build (typecheck, lint and format pass in CI)
+- [x] CI green: rendered MP4 and stills uploaded as the `21-enolates-aldol-claisen` artifact. Earlier failures, all root-caused:
+  - duplicate `top` prop on `StepPanel` (TypeScript TS2783); removed
+  - Prettier formatting; CI patch applied, lockfile committed
+  - narration gaps outside 3-8 s; lengths set to measured TTS durations
 - [ ] Merged
+
+Stills reviewed against the design plan; layout fixes applied (alpha-H ring, enolate arrows, aldol panel 2 spacing, E1cB hydroxide arrow, takeaways card). The narrated closing card replaces lesson 20's silent card; a 1 s fade to black follows the 6 s gap.
