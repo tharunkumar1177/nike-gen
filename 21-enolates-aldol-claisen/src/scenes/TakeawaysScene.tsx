@@ -46,7 +46,6 @@ export function TakeawaysScene() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "center",
-          justifyContent: "center",
           gap: 48,
           fontFamily: FONT,
           fontSize: 40,
