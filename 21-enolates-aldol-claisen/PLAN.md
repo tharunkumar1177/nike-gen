@@ -76,13 +76,54 @@ Concept: a C-H bond alpha to a carbonyl is weakly acidic; base converts it to a 
 
 ## Design plan
 
-Pending (designer).
+Designer plan accepted with the corrections below. Narration lives in `audio/script.json` (to be built); scene = TTS clip + 6 s gap, 30-frame crossfades. About 557 words, about 223 s.
+
+### Style
+
+White background, IBM Plex Sans (Latin + Greek). 100 px safe margin. Title 70 px bold #1C1C1E at (100, 96), no rules; content band y 240-980. Body 48 / label 32 / Note 28. Note box at (100, 880), 640x100, fill #FFFBEB, 2 px border #FDE68A, radius 16, text #92400E. Takeaways card at (360, 240), 1200x640, 2 px #E5E7EB, radius 24, soft shadow. Colour never carries meaning alone (text tags: delta+, delta-, "no alpha-H").
+
+| Token | Hex | Role |
+| --- | --- | --- |
+| ink | #1C1C1E | bonds, text |
+| gray | #6B7280 | captions, conditions |
+| accent | #2563EB | enolate carbon, nucleophile, pKa bars |
+| oxy | #DC2626 | O atoms, negative charge on O |
+| warn | #B45309 | base, leaving group, alpha-H being removed |
+
+### Storyboard (scene id, title, narration words)
+
+1. `alpha-acidity`, "Why Is the α-H Acidic?" (79): acetone with δ+/δ−, alpha-H pill; pKa bar chart (origin (900, 860), 30 px per unit): beta-diketone 9, alcohol 16, ketone 19, ester 25.
+2. `enolate-resonance`, "Meet the Enolate" (63): deprotonation arrow, two resonance forms (420, 520) and (1220, 520), curved arrows draw on in 20 frames.
+3. `kinetic-vs-thermodynamic`, "Two Enolates, One Dial" (77): unsymmetrical ketone (2-methylcyclohexanone), LDA −78 °C to less-substituted (kinetic) enolate; weaker base, warmer to more-substituted (thermodynamic).
+4. `aldol-mechanism`, "The Aldol, Step by Step" (61): 2 CH₃CHO to 3-hydroxybutanal, three panels at x 100 / 680 / 1260.
+5. `e1cb-crossed`, "Losing Water, Choosing Partners" (78): E1cB to but-2-enal, conjugation highlighted; crossed-aldol rule card (one partner without alpha-H).
+6. `claisen`, "The Claisen Condensation" (67): 2 ethyl acetate to ethyl acetoacetate, three panels.
+7. `full-equivalent`, "Why a Full Equivalent?" (73): ester pKa 25 vs beta-keto ester 11, "1.0 equiv" tag, equilibrium pulled to product.
+8. `biology-hooks`, "Nature Runs the Same Arrows" (59): aldolase retro-aldol of fructose 1,6-bisphosphate; fatty-acid chain growth by Claisen-type condensation.
+9. `key-takeaways` (40): narrated closing card, bullets every 1.5 s, fade out.
+
+Motion: drop-ins 18 frames ease-out cubic, arrows draw 20 frames, bars grow 24 frames.
+
+### Corrections applied to the designer plan (brief-only facts)
+
+- Scene 1 chart uses "alcohol 16" from the brief, not "water 15.7"; caption "approximate, solvent-dependent".
+- Scene 6 drops the transesterification note and "ethanol" solvent detail; Note box: the full equivalent of base is covered in scene 7.
+- Scene 7 drops "acid workup" unless the brief is extended.
+- Scene 8 drops the ketone-body claim; "two carbons at a time" kept as "even carbon counts" per the brief.
+- Scene 3 drops "bulky, grabs the easier hydrogen" as a causal claim; the brief states only the outcome (LDA gives the less-substituted kinetic enolate).
+- Scene 4 says "base" rather than "dilute sodium hydroxide" if not in the brief (brief: NaOH or NaOEt).
+- Scene 2 includes the brief misconception "enol is the neutral tautomer; enolate is the anion".
+
+### Open design questions
+
+- Scene 3 substrate (2-methylcyclohexanone assumed).
+- Closing card narrated (about 16 s) rather than silent as in lesson 20.
 
 ## Status
 
 - [x] Scope
 - [x] Research
-- [ ] Design
+- [x] Design (narration to be reworded for the corrections before build)
 - [ ] Build
 - [ ] CI green
 - [ ] Merged
