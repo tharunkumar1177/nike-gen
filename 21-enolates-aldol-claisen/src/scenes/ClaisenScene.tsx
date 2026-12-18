@@ -64,9 +64,9 @@ export function ClaisenScene() {
       <Text x={960} y={345} size={30} anchor="middle" color={colors.gray} opacity={strip}>
         1 equivalent NaOEt · ethyl acetate to ethyl acetoacetate
       </Text>
-      <StepPanel left={P1} top={TOP} {...PANEL} step={1} title="Enolate forms" opacity={panelOne} />
-      <StepPanel left={P2} top={TOP} {...PANEL} step={2} title="Enolate attacks ester" opacity={panelTwo} />
-      <StepPanel left={P3} top={TOP} {...PANEL} step={3} title="Ethoxide leaves" opacity={panelThree} />
+      <StepPanel left={P1} {...PANEL} step={1} title="Enolate forms" opacity={panelOne} />
+      <StepPanel left={P2} {...PANEL} step={2} title="Enolate attacks ester" opacity={panelTwo} />
+      <StepPanel left={P3} {...PANEL} step={3} title="Ethoxide leaves" opacity={panelThree} />
       <Canvas>
         <Mol mol={ETHYL_ACETATE} at={acetate} opacity={panelOne} />
         <SvgText x={P1 + 90} y={TOP + 190} size={40} weight={700} fill={colors.warn} opacity={panelOne}>

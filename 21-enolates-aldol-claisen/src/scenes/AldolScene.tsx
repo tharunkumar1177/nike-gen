@@ -64,9 +64,9 @@ export function AldolScene() {
       <Text x={960} y={345} size={30} anchor="middle" color={colors.gray} opacity={strip}>
         conditions: NaOH
       </Text>
-      <StepPanel left={P1} top={TOP} {...PANEL} step={1} title="Enolate forms" opacity={panelOne} />
-      <StepPanel left={P2} top={TOP} {...PANEL} step={2} title="Enolate attacks C=O" opacity={panelTwo} />
-      <StepPanel left={P3} top={TOP} {...PANEL} step={3} title="Protonation" opacity={panelThree} />
+      <StepPanel left={P1} {...PANEL} step={1} title="Enolate forms" opacity={panelOne} />
+      <StepPanel left={P2} {...PANEL} step={2} title="Enolate attacks C=O" opacity={panelTwo} />
+      <StepPanel left={P3} {...PANEL} step={3} title="Protonation" opacity={panelThree} />
       <Canvas>
         <Mol mol={ACETALDEHYDE} at={one} opacity={panelOne} />
         <SvgText x={P1 + 100} y={TOP + 190} size={44} weight={700} fill={colors.warn} opacity={panelOne}>
