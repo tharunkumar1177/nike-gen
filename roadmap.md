@@ -52,13 +52,5 @@
 - [ ] Lessons 11–15: coordination chemistry, CFT, ligand field/Jahn–Teller, organometallics, complex mechanisms
 - [ ] Lessons 16–20: solid state/band theory, HSAB & non-aqueous, Ellingham/metallurgy, bioinorganic, salt analysis
 
-Each lesson must include: concept statement, hero diagram, step panels, ≥1 worked example, pitfalls box, key-takeaways card.
-
-
-
-## Decisions
-- Depth: layered — core explanation + optional deep-dive per lesson
-- Style: bright textbook — white background, bold color-coded diagrams, crisp sans type
-
 
 

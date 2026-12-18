@@ -1,15 +1,10 @@
-Build a Notion clone, every features should exactly be like Notion but keep the project name as something else. Tech stack - for frontend I think they use Next js and figure out other stacks (come up optimal one)
-
 optimize the guardrails for AI Agent. Do not elaborate it or exaggerate it. keep it short and simple
 
 
-keep in mind that Orchestrator should not just give the other agents a big chunk of work [because the model has only 300k context window], instead it should iteratively build the application using these agents
+keep in mind that Orchestrator should not just give the other agents a big chunk of work [because the model has only 300k context window], instead it should `iteratively` build the application using these agents
 
 Github Actions CI is the only compile and Build authority, there is no local runtime. By default use Blueprints skill for  managing context. first come up with a plan and write Agent file for cursor. Build our application with aesthetics and intuitive UI. 
 
-
-architect doesn't going to run build commands, it's job is to calculate the feasibility, trade-offs and future scope for better scalability and maintainbility
-I have described the Agent requirements vaguely, coming up with best config is your job
 
 considering the following, whil agent file, 
 
@@ -129,37 +124,11 @@ git push -u origin main
 
 ## AGENT HQ
 
-we already have agents [Research, Designer, Architect, Coder, Planner, Reviewer]. find the opitimal model for these from the available list.
-Design specialized subagent for Cursor [ Reviewer]. Describe its role and how it should respond. Give description for each agent (cursor) and if additional property required - add them as well.
-
-
-
-Research Agent - Research for the existing product's system, features.
-
-Designer - responsible for designing Aesthetics and intuitive UI,  UI workflows. Returns Design plan with granular details. currently it writes code
-
-Productmind - Researches [external media like relevant subreddit page, ] what existing product failed address or could have done better that speaks for the product itself. can only be called by {Designer, Research Agent}
-
-Reviewer - reviews code by build error check via gh-cli CI logs, polls and returns what actually causing build fails/ errors
-
-
----
-
-write all the Agent config in an .md file
-
-
-subAgent - Research, review through CI logs
 
 
 - Also come up with the list of best model that are best fit that specific role. [Do web research, get data from only legit sites. Do not spawn subAgents for this task]
 
 
-### SubAgent models:
-
-- **Claude:** Opus 4.5 (high thinking), Sonnet 4.5 (thinking), Sonnet 4, Haiku 4.5 (thinking)
-- **GPT:** 5.1, 5.2, 5.3 Codex, 5.4 Mini, 5.4 Nano, 5 Mini
-- **Gemini:** 3.1 Pro, 3.5 Flash, 3 Flash, 2.5 Flash
-- **Others:** Kimi K3, Kimi K2.7 Code, GLM 5.2, Composer 2.5
 
 ROADMAP.md
 
@@ -212,48 +181,11 @@ Alternatives: /clear for a new session, /fork to branch from a message.
 Start a new chat (/clear or /new in the CLI)
 
 
------------------
-
-
-
-
-
-
-
-
-
-
-
-
-The agent finds the library's ID, then pulls the relevant docs into its context.
-
-**Name the library directly** to skip the lookup step. Use its ID, written as `/owner/repo`:
-
-> Implement Supabase auth with email magic links. use library /supabase/supabase
-
-**Make it automatic with a rule.** Create `.cursor/rules/context7.mdc`:
-
-```markdown
----
-description: Use Context7 for library documentation
-alwaysApply: true
----
-When writing code that uses a third-party library or framework, or when generating
-setup/configuration steps, use the Context7 MCP tools to fetch current docs
-before answering.
-```
-
-
-## Note for this repo
-
-Context7 ....`researcher` and `architect` --- checking library APIs and versions. That would mean mentioning it in their files under `.cursor/agents/`. The remote option also fits your "nothing runs locally" rule, since no local process is involved.
-
-
 
 - If you have branch conflict, while commiting, stop and ask user
 
 
-------------
+---
 
 
 
@@ -411,4 +343,100 @@ Pixels are the right unit here. "1080p" wasn't needed, so I removed it, and the 
 Remotion runs your scenes in a headless browser, but it isn't a web page that resizes to fit a screen. The composition is fixed at 1920×1080, the size set under "Resolution and aspect ratio" in `style.md`. Remotion captures each frame as an image that exact size and encodes those images into the video. So 1 px in the code is 1 pixel of the final video, whatever screen it's later watched on. That makes px a precise unit: 70 px is always 70 of the frame's 1080 rows. "At 1080p" only repeated the resolution, which `style.md` already fixes.
 
 Your question is still written at the bottom of `style.md`. I left it alone, so delete it whenever you're ready.
+
+
+
+
+## Commands 
+
+- check any of the worktrees has uncommited changes, if it has push them, if it isn't delete them
+
+
+# ASD-STE100
+
+Explain the selected text, or your last response, in ASD-STE100 Simplified Technical English. Apply it about 80% of the way: short sentences, active voice, common words. Keep technical terms, code names, and file paths unchanged. Readability wins over strict compliance.
+
+
+
+# Agent Writer
+
+Write or revise agent instructions.
+
+- Strike a balance: specific enough to act on, general enough to adapt. Avoid rigid scripts and vague goals.
+- Be concise. State each instruction once, plainly, without emphasis or filler.
+
+
+
+
+
+I've assigned models to all five agents, created the Reviewer at `.cursor/agents/reviewer.md`, and wired it into the orchestrator's build loop in `AGENTS.md`. Kimi K3 is the strongest model on your list by a wide margin, so it goes where code quality matters most. The faster, cheaper models go to the agents that mostly read docs and logs.
+
+
+
+- **Coder: Kimi K3.** It leads every coding benchmark I found among the available models. On Terminal-Bench 2.1 it scores 88.3 against GLM 5.2's 82.7 ([Moonshot](https://github.com/MoonshotAI/Kimi-K3)). On hard long-running tasks the gap is bigger: DeepSWE 67.5 vs 46.2 and SWE-Marathon 42 vs 13. On Artificial Analysis's independent Coding Index it scores 76.2, against 70.1 for Gemini 3.5 Flash and 68.8 for GLM 5.2. 
+
+- **Designer** human-voted [WebDev Arena](https://arena.ai/leaderboard/code/webdev)
+
+- **Architect** Reasoning, GPQA Diamond, and Humanity's Last Exam
+
+- **Researcher: Gemini 3.5 Flash.** Google built it for subagent work. It has a 1M-token context window, built-in Google Search grounding, and strong tool-use scores: MCP Atlas 83.6 and Toolathlon 56.5 ([DeepMind](https://deepmind.google/models/model-cards/gemini-3-5-flash/)).
+
+
+
+I didn't pick the Claude 4.5 models, GPT-5.1 or 5.2, or the Gemini 2.5/3 Flash models. They're a generation older and trail on current benchmarks; GPT-5.1, for example, scores 49.4 on the Coding Index. Kimi K2.7 Code (60.8) only publishes results from Moonshot's own internal benchmarks, so its claims haven't been independently checked. Composer 2.5 is solid and cheap, but trails on Terminal-Bench (69.3% on version 2.0).
+
+**The Reviewer**
+- It's read-only and runs in the foreground, because the orchestrator needs its answer before sending fixes to the coder.
+- It checks `gh` access first and waits for a running build with `gh run watch`, reporting the run as stuck after about 20 minutes.
+- It reads only the failing jobs' logs and finds the first real error in each. Errors that follow from that first one are grouped under it.
+- It opens the source file to confirm a cause before reporting it, and sorts each cause into code, dependency, workflow config, infrastructure, or flaky.
+- It returns the run, root causes with `file:line` and a short log excerpt, the follow-on errors, a fix direction for the coder, and a confidence level, in about 400 words. It never edits code, re-runs jobs, or pushes.
+
+**Other edits**
+- I also edited `AGENTS.md`. The team table now includes the Reviewer. Build-loop step 6 now hands the CI run to the Reviewer and sends its diagnosis to the coder, instead of the orchestrator reading logs itself.
+- I added "fixing CI failures diagnosed by the `reviewer`" to the coder's description.
+- Your uncommitted `architect.md` change set it to `claude-sonnet-5`, which isn't on the subagent model list, so I replaced it. If you meant to keep it, say so and I'll switch it back.
+
+One search for Cursor's config fields accidentally ran across the whole workspace and returned a few lines of `prompts.md`, which `AGENTS.md` says never to read. I didn't use anything from it.
+
+All model numbers come from the vendors' own pages plus two independent sources, Artificial Analysis and LMArena. Most coding scores are self-reported by the vendors. Kimi K3's Terminal-Bench score in particular hasn't been reproduced by anyone else yet.
+
+
+---
+
+
+
+Context7 is an MCP server from Upstash. It gives the agent current, version-specific library documentation instead of relying on what the model remembers. To set it up in Cursor, add it to an MCP config file, then ask for it in your prompts or add a rule so it's used automatically.
+
+
+## 2. Add the server to Cursor
+
+Choose where the config should apply:
+- **All projects:** `~/.cursor/mcp.json` (on Windows that's `C:\Users\<you>\.cursor\mcp.json`)
+- **This repo only:** `.cursor/mcp.json` in the project root
+
+You can also go to **Cursor Settings → MCP / Tools & Integrations → Add new MCP server**, which opens the same file.
+
+- Remote server
+- Local server
+
+
+
+## Rules
+
+- `.cursor/rules/context7.mdc`:
+
+```markdown
+---
+description: Use Context7 for library documentation
+alwaysApply: true
+---
+When writing code that uses a third-party library or framework, or when generating
+setup/configuration steps, use the Context7 MCP tools to fetch current docs
+before answering.
+```
+
+## Note for this repo
+
+Your `AGENTS.md` sends documentation and web research to the `researcher` subagent. If you want Context7 in that workflow, it fits best as a tool `researcher` (and `architect`) use when checking library APIs and versions. That would mean mentioning it in their files under `.cursor/agents/`. The remote option also fits your "nothing runs locally" rule, since no local process is involved.
 
