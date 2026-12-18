@@ -30,13 +30,26 @@ export function FullEquivalentScene() {
   const productGrow = progress(frame, CUES.product, CUES.product + 24);
   const rows = [
     { name: "ester", pka: 25, y: 340, grow: esterGrow, color: colors.gray },
-    { name: "β-keto ester", pka: 11, y: 470, grow: productGrow, color: colors.accent },
+    {
+      name: "β-keto ester",
+      pka: 11,
+      y: 470,
+      grow: productGrow,
+      color: colors.accent,
+    },
   ] as const;
   const equiv = fadeIn(frame, CUES.equiv);
   return (
     <AbsoluteFill>
       <SceneTitle>Why a Full Equivalent?</SceneTitle>
-      <Text x={ORIGIN + 325} y={285} size={30} anchor="middle" color={colors.gray} opacity={fadeIn(frame, 15)}>
+      <Text
+        x={ORIGIN + 325}
+        y={285}
+        size={30}
+        anchor="middle"
+        color={colors.gray}
+        opacity={fadeIn(frame, 15)}
+      >
         approximate pK<Sub>a</Sub> · lower = more acidic
       </Text>
       <Canvas>
@@ -44,10 +57,23 @@ export function FullEquivalentScene() {
           const width = row.pka * UNIT * row.grow;
           return (
             <g key={row.name} opacity={fadeIn(frame, 15)}>
-              <SvgText x={ORIGIN - 20} y={row.y + HEIGHT / 2} size={32} anchor="end" weight={row.name === "ester" ? 400 : 700}>
+              <SvgText
+                x={ORIGIN - 20}
+                y={row.y + HEIGHT / 2}
+                size={32}
+                anchor="end"
+                weight={row.name === "ester" ? 400 : 700}
+              >
                 {row.name}
               </SvgText>
-              <rect x={ORIGIN} y={row.y} width={width} height={HEIGHT} rx={10} fill={row.color} />
+              <rect
+                x={ORIGIN}
+                y={row.y}
+                width={width}
+                height={HEIGHT}
+                rx={10}
+                fill={row.color}
+              />
               {row.grow > 0.5 ? (
                 <text
                   x={ORIGIN + width - 16}
@@ -65,9 +91,26 @@ export function FullEquivalentScene() {
             </g>
           );
         })}
-        <line x1={ORIGIN} y1={320} x2={ORIGIN} y2={560} stroke={colors.text} strokeWidth={3} opacity={fadeIn(frame, 15)} />
+        <line
+          x1={ORIGIN}
+          y1={320}
+          x2={ORIGIN}
+          y2={560}
+          stroke={colors.text}
+          strokeWidth={3}
+          opacity={fadeIn(frame, 15)}
+        />
         <g opacity={equiv}>
-          <rect x={1370} y={350} width={400} height={150} rx={24} fill={colors.warnFill} stroke={colors.warn} strokeWidth={3} />
+          <rect
+            x={1370}
+            y={350}
+            width={400}
+            height={150}
+            rx={24}
+            fill={colors.warnFill}
+            stroke={colors.warn}
+            strokeWidth={3}
+          />
           <SvgText x={1570} y={400} size={60} weight={700} fill={colors.warn}>
             1.0 equiv
           </SvgText>
@@ -76,18 +119,39 @@ export function FullEquivalentScene() {
           </SvgText>
         </g>
       </Canvas>
-      <Text x={960} y={650} size={40} anchor="middle" opacity={fadeIn(frame, CUES.pull - 90)}>
+      <Text
+        x={960}
+        y={650}
+        size={40}
+        anchor="middle"
+        opacity={fadeIn(frame, CUES.pull - 90)}
+      >
         ethyl acetate
         <EqArrow forward={colors.accent} reverse={colors.gray} />
         ethyl acetoacetate
       </Text>
-      <Text x={960} y={730} size={40} anchor="middle" opacity={fadeIn(frame, CUES.deprotonate)}>
+      <Text
+        x={960}
+        y={730}
+        size={40}
+        anchor="middle"
+        opacity={fadeIn(frame, CUES.deprotonate)}
+      >
         ethyl acetoacetate + EtO⁻
         <Arrow />
         enolate
       </Text>
-      <Text x={960} y={805} size={34} anchor="middle" color={colors.accent} weight={700} opacity={fadeIn(frame, CUES.pull)}>
-        product removed as enolate: pK<Sub>a</Sub> 11 vs 25 pulls the equilibrium right
+      <Text
+        x={960}
+        y={805}
+        size={34}
+        anchor="middle"
+        color={colors.accent}
+        weight={700}
+        opacity={fadeIn(frame, CUES.pull)}
+      >
+        product removed as enolate: pK<Sub>a</Sub> 11 vs 25 pulls the
+        equilibrium right
       </Text>
       <NoteBox opacity={equiv} width={820}>
         The base is consumed: a full equivalent, not a catalytic amount.

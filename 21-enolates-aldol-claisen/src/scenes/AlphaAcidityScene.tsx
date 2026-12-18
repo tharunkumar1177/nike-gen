@@ -69,7 +69,13 @@ export function AlphaAcidityScene() {
   return (
     <AbsoluteFill>
       <SceneTitle>Why Is the α-H Acidic?</SceneTitle>
-      <Para left={100} top={262} width={780} size={34} opacity={fadeIn(frame, CUES.concept)}>
+      <Para
+        left={100}
+        top={262}
+        width={780}
+        size={34}
+        opacity={fadeIn(frame, CUES.concept)}
+      >
         A C–H bond next to a carbonyl is weakly acidic. Base turns it into an
         enolate, a carbon nucleophile.
       </Para>
@@ -84,13 +90,34 @@ export function AlphaAcidityScene() {
           stroke={colors.warn}
           strokeWidth={3}
         />
-        <SvgText x={hydrogen.x} y={hydrogen.y + 62} size={32} weight={700} fill={colors.warn} opacity={tags}>
+        <SvgText
+          x={hydrogen.x}
+          y={hydrogen.y + 62}
+          size={32}
+          weight={700}
+          fill={colors.warn}
+          opacity={tags}
+        >
           α-H
         </SvgText>
-        <SvgText x={oxygen.x + 74} y={oxygen.y - 6} size={36} weight={700} fill={colors.oxy} opacity={tags}>
+        <SvgText
+          x={oxygen.x + 74}
+          y={oxygen.y - 6}
+          size={36}
+          weight={700}
+          fill={colors.oxy}
+          opacity={tags}
+        >
           δ−
         </SvgText>
-        <SvgText x={carbon.x + 64} y={carbon.y + 6} size={36} weight={700} fill={colors.accent} opacity={tags}>
+        <SvgText
+          x={carbon.x + 64}
+          y={carbon.y + 6}
+          size={36}
+          weight={700}
+          fill={colors.accent}
+          opacity={tags}
+        >
           δ+
         </SvgText>
         {BARS.map((bar) => {

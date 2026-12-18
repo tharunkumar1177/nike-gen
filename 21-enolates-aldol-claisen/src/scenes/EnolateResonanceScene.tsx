@@ -57,7 +57,14 @@ export function EnolateResonanceScene() {
       <SceneTitle>Meet the Enolate</SceneTitle>
       <Canvas>
         <Mol mol={ACETONE} at={KETONE} opacity={ketone} />
-        <SvgText x={hydrogen.x - 40} y={hydrogen.y - 96} size={44} weight={700} fill={colors.warn} opacity={ketone}>
+        <SvgText
+          x={hydrogen.x - 40}
+          y={hydrogen.y - 96}
+          size={44}
+          weight={700}
+          fill={colors.warn}
+          opacity={ketone}
+        >
           B⁻
         </SvgText>
         <CurvedArrow
@@ -72,7 +79,13 @@ export function EnolateResonanceScene() {
           to={{ x: 780, y: 540 }}
           progress={toEnolate}
         />
-        <SvgText x={690} y={490} size={32} fill={colors.gray} opacity={toEnolate}>
+        <SvgText
+          x={690}
+          y={490}
+          size={32}
+          fill={colors.gray}
+          opacity={toEnolate}
+        >
           − BH
         </SvgText>
         <Mol mol={ENOLATE_CARBON} at={FORM_A} opacity={formA} />
@@ -101,10 +114,22 @@ export function EnolateResonanceScene() {
           progress={resonance}
         />
         <Mol mol={ENOLATE_OXYGEN} at={FORM_B} opacity={formB} />
-        <SvgText x={FORM_A.x} y={720} size={32} fill={colors.gray} opacity={formA}>
+        <SvgText
+          x={FORM_A.x}
+          y={720}
+          size={32}
+          fill={colors.gray}
+          opacity={formA}
+        >
           charge on carbon
         </SvgText>
-        <SvgText x={FORM_B.x} y={720} size={32} fill={colors.gray} opacity={formB}>
+        <SvgText
+          x={FORM_B.x}
+          y={720}
+          size={32}
+          fill={colors.gray}
+          opacity={formB}
+        >
           charge on oxygen
         </SvgText>
       </Canvas>

@@ -45,8 +45,18 @@ export function AldolScene() {
   const one = { x: P1 + 300, y: TOP + 300, scale: 1.3 } as const;
   const hydrogen = at(ACETALDEHYDE, "h", one);
 
-  const enolate = { x: P2 + 150, y: TOP + 420, scale: 1.1, flip: true } as const;
-  const aldehyde = { x: P2 + 330, y: TOP + 270, scale: 1.1, flip: true } as const;
+  const enolate = {
+    x: P2 + 150,
+    y: TOP + 420,
+    scale: 1.1,
+    flip: true,
+  } as const;
+  const aldehyde = {
+    x: P2 + 330,
+    y: TOP + 270,
+    scale: 1.1,
+    flip: true,
+  } as const;
   const nucleophile = at(ALDEHYDE_ENOLATE, "ca", enolate);
   const electrophile = at(ALDEHYDE, "c", aldehyde);
 
@@ -61,15 +71,47 @@ export function AldolScene() {
         <Arrow />
         3-hydroxybutanal
       </Text>
-      <Text x={960} y={345} size={30} anchor="middle" color={colors.gray} opacity={strip}>
+      <Text
+        x={960}
+        y={345}
+        size={30}
+        anchor="middle"
+        color={colors.gray}
+        opacity={strip}
+      >
         conditions: NaOH
       </Text>
-      <StepPanel left={P1} {...PANEL} step={1} title="Enolate forms" opacity={panelOne} />
-      <StepPanel left={P2} {...PANEL} step={2} title="Enolate attacks C=O" opacity={panelTwo} />
-      <StepPanel left={P3} {...PANEL} step={3} title="Protonation" opacity={panelThree} />
+      <StepPanel
+        left={P1}
+        {...PANEL}
+        step={1}
+        title="Enolate forms"
+        opacity={panelOne}
+      />
+      <StepPanel
+        left={P2}
+        {...PANEL}
+        step={2}
+        title="Enolate attacks C=O"
+        opacity={panelTwo}
+      />
+      <StepPanel
+        left={P3}
+        {...PANEL}
+        step={3}
+        title="Protonation"
+        opacity={panelThree}
+      />
       <Canvas>
         <Mol mol={ACETALDEHYDE} at={one} opacity={panelOne} />
-        <SvgText x={P1 + 100} y={TOP + 190} size={44} weight={700} fill={colors.warn} opacity={panelOne}>
+        <SvgText
+          x={P1 + 100}
+          y={TOP + 190}
+          size={44}
+          weight={700}
+          fill={colors.warn}
+          opacity={panelOne}
+        >
           HO⁻
         </SvgText>
         <CurvedArrow
@@ -79,7 +121,13 @@ export function AldolScene() {
           progress={base}
           color={colors.warn}
         />
-        <SvgText x={P1 + 250} y={TOP + 410} size={30} fill={colors.gray} opacity={base}>
+        <SvgText
+          x={P1 + 250}
+          y={TOP + 410}
+          size={30}
+          fill={colors.gray}
+          opacity={base}
+        >
           α-H removed → enolate
         </SvgText>
 
@@ -102,7 +150,13 @@ export function AldolScene() {
           strokeDasharray="10 10"
           opacity={bond * (1 - pulse)}
         />
-        <SvgText x={P2 + 250} y={TOP + 440} size={28} fill={colors.accent} opacity={bond}>
+        <SvgText
+          x={P2 + 250}
+          y={TOP + 440}
+          size={28}
+          fill={colors.accent}
+          opacity={bond}
+        >
           new C–C bond
         </SvgText>
 
@@ -116,7 +170,13 @@ export function AldolScene() {
           strokeWidth={4}
           opacity={pulse}
         />
-        <SvgText x={P3 + 250} y={TOP + 410} size={28} fill={colors.accent} opacity={pulse}>
+        <SvgText
+          x={P3 + 250}
+          y={TOP + 410}
+          size={28}
+          fill={colors.accent}
+          opacity={pulse}
+        >
           β-hydroxy carbonyl
         </SvgText>
       </Canvas>

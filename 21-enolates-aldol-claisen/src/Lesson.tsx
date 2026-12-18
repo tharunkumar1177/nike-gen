@@ -27,9 +27,17 @@ const STEPS: { id: NarratedScene; name: string; scene: ReactNode }[] = [
     scene: <KineticThermoScene />,
   },
   { id: "aldol-mechanism", name: "Aldol mechanism", scene: <AldolScene /> },
-  { id: "e1cb-crossed", name: "Dehydration and crossed aldol", scene: <DehydrationScene /> },
+  {
+    id: "e1cb-crossed",
+    name: "Dehydration and crossed aldol",
+    scene: <DehydrationScene />,
+  },
   { id: "claisen", name: "Claisen condensation", scene: <ClaisenScene /> },
-  { id: "full-equivalent", name: "Full equivalent of base", scene: <FullEquivalentScene /> },
+  {
+    id: "full-equivalent",
+    name: "Full equivalent of base",
+    scene: <FullEquivalentScene />,
+  },
   { id: "biology-hooks", name: "Biology", scene: <BiologyScene /> },
   { id: "key-takeaways", name: "Key takeaways", scene: <TakeawaysScene /> },
 ];

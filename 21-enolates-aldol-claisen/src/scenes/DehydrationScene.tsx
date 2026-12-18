@@ -57,10 +57,20 @@ export function DehydrationScene() {
       <SceneTitle>Losing Water, Choosing Partners</SceneTitle>
       <Canvas>
         <Mol mol={HYDROXYBUTANAL} at={ALDOL} opacity={aldol} />
-        <SvgText x={ALDOL.x + 115} y={590} size={30} fill={colors.gray} opacity={aldol}>
+        <SvgText
+          x={ALDOL.x + 115}
+          y={590}
+          size={30}
+          fill={colors.gray}
+          opacity={aldol}
+        >
           3-hydroxybutanal
         </SvgText>
-        <ReactionArrow from={{ x: 400, y: 480 }} to={{ x: 700, y: 480 }} progress={first} />
+        <ReactionArrow
+          from={{ x: 400, y: 480 }}
+          to={{ x: 700, y: 480 }}
+          progress={first}
+        />
         <SvgText x={550} y={440} size={30} fill={colors.gray} opacity={first}>
           base removes α-H
         </SvgText>
@@ -79,15 +89,38 @@ export function DehydrationScene() {
           progress={arrowTwo}
           color={colors.warn}
         />
-        <SvgText x={ENOLATE.x + 115} y={590} size={30} fill={colors.gray} opacity={enolate}>
+        <SvgText
+          x={ENOLATE.x + 115}
+          y={590}
+          size={30}
+          fill={colors.gray}
+          opacity={enolate}
+        >
           E1cB: enolate expels OH⁻
         </SvgText>
-        <ReactionArrow from={{ x: 1030, y: 480 }} to={{ x: 1290, y: 480 }} progress={second} />
+        <ReactionArrow
+          from={{ x: 1030, y: 480 }}
+          to={{ x: 1290, y: 480 }}
+          progress={second}
+        />
         <Mol mol={CROTONALDEHYDE} at={ENONE} opacity={enone} />
-        <SvgText x={ENONE.x + 115} y={590} size={30} fill={colors.gray} opacity={enone}>
+        <SvgText
+          x={ENONE.x + 115}
+          y={590}
+          size={30}
+          fill={colors.gray}
+          opacity={enone}
+        >
           but-2-enal + H₂O
         </SvgText>
-        <SvgText x={ENONE.x + 115} y={632} size={30} weight={700} fill={colors.accent} opacity={enone}>
+        <SvgText
+          x={ENONE.x + 115}
+          y={632}
+          size={30}
+          weight={700}
+          fill={colors.accent}
+          opacity={enone}
+        >
           conjugated C=C–C=O
         </SvgText>
       </Canvas>

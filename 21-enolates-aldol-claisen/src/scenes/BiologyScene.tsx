@@ -70,15 +70,38 @@ export function BiologyScene() {
             </div>
             <Canvas>
               <g opacity={opacity} transform={`translate(0 ${dy})`}>
-                <rect x={cx - 340} y={CARD.top + 140} width={680} height={90} rx={45} fill="#FFFFFF" stroke={card.color} strokeWidth={4} />
+                <rect
+                  x={cx - 340}
+                  y={CARD.top + 140}
+                  width={680}
+                  height={90}
+                  rx={45}
+                  fill="#FFFFFF"
+                  stroke={card.color}
+                  strokeWidth={4}
+                />
                 <SvgText x={cx} y={CARD.top + 185} size={38} weight={500}>
                   {card.first}
                 </SvgText>
                 <SvgText x={cx} y={CARD.top + 290} size={32} fill={colors.gray}>
                   {card.arrow}
                 </SvgText>
-                <rect x={cx - 340} y={CARD.top + 400} width={680} height={90} rx={45} fill={card.color} />
-                <SvgText x={cx} y={CARD.top + 445} size={38} weight={700} fill="#FFFFFF" opacity={arrow}>
+                <rect
+                  x={cx - 340}
+                  y={CARD.top + 400}
+                  width={680}
+                  height={90}
+                  rx={45}
+                  fill={card.color}
+                />
+                <SvgText
+                  x={cx}
+                  y={CARD.top + 445}
+                  size={38}
+                  weight={700}
+                  fill="#FFFFFF"
+                  opacity={arrow}
+                >
                   {card.last}
                 </SvgText>
               </g>
@@ -94,7 +117,14 @@ export function BiologyScene() {
           </div>
         );
       })}
-      <Text x={960} y={895} size={44} weight={700} anchor="middle" opacity={fadeIn(frame, CLOSE)}>
+      <Text
+        x={960}
+        y={895}
+        size={44}
+        weight={700}
+        anchor="middle"
+        opacity={fadeIn(frame, CLOSE)}
+      >
         Same arrows, inside you.
       </Text>
     </AbsoluteFill>

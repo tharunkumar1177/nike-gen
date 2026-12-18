@@ -42,33 +42,83 @@ export function KineticThermoScene() {
       <SceneTitle>Two Enolates, One Dial</SceneTitle>
       <Canvas>
         <Mol mol={KETONE_RING} at={KETONE} opacity={ketone} />
-        <SvgText x={330} y={290} size={40} weight={700} fill={colors.accent} opacity={lda}>
+        <SvgText
+          x={330}
+          y={290}
+          size={40}
+          weight={700}
+          fill={colors.accent}
+          opacity={lda}
+        >
           LDA
         </SvgText>
-        <ReactionArrow from={{ x: 500, y: 540 }} to={{ x: 940, y: 450 }} progress={kineticArrow} color={colors.accent} />
-        <SvgText x={720} y={425} size={30} fill={colors.accent} opacity={kineticArrow}>
+        <ReactionArrow
+          from={{ x: 500, y: 540 }}
+          to={{ x: 940, y: 450 }}
+          progress={kineticArrow}
+          color={colors.accent}
+        />
+        <SvgText
+          x={720}
+          y={425}
+          size={30}
+          fill={colors.accent}
+          opacity={kineticArrow}
+        >
           LDA, −78 °C, THF
         </SvgText>
         <Mol mol={ENOLATE_KINETIC} at={KINETIC} opacity={kinetic} />
-        <ReactionArrow from={{ x: 500, y: 660 }} to={{ x: 940, y: 760 }} progress={thermoArrow} color={colors.gray} />
-        <SvgText x={720} y={785} size={30} fill={colors.gray} opacity={thermoArrow}>
+        <ReactionArrow
+          from={{ x: 500, y: 660 }}
+          to={{ x: 940, y: 760 }}
+          progress={thermoArrow}
+          color={colors.gray}
+        />
+        <SvgText
+          x={720}
+          y={785}
+          size={30}
+          fill={colors.gray}
+          opacity={thermoArrow}
+        >
           weaker base, warmer, reversible
         </SvgText>
         <Mol mol={ENOLATE_THERMO} at={THERMO} opacity={thermo} />
       </Canvas>
-      <Text x={1360} y={420} size={34} weight={700} color={colors.accent} opacity={kinetic}>
+      <Text
+        x={1360}
+        y={420}
+        size={34}
+        weight={700}
+        color={colors.accent}
+        opacity={kinetic}
+      >
         Kinetic enolate
       </Text>
       <Text x={1360} y={472} size={28} color={colors.gray} opacity={kinetic}>
         less substituted · forms faster
       </Text>
-      <Text x={1360} y={750} size={34} weight={700} color={colors.gray} opacity={thermo}>
+      <Text
+        x={1360}
+        y={750}
+        size={34}
+        weight={700}
+        color={colors.gray}
+        opacity={thermo}
+      >
         Thermodynamic enolate
       </Text>
       <Text x={1360} y={802} size={28} color={colors.gray} opacity={thermo}>
         more substituted · more stable
       </Text>
-      <Text x={330} y={340} size={30} anchor="middle" color={colors.gray} opacity={lda}>
+      <Text
+        x={330}
+        y={340}
+        size={30}
+        anchor="middle"
+        color={colors.gray}
+        opacity={lda}
+      >
         conjugate acid pK<Sub>a</Sub> 36
       </Text>
       <NoteBox opacity={fadeIn(frame, CUES.note)}>

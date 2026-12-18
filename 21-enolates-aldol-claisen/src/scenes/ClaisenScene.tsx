@@ -61,15 +61,47 @@ export function ClaisenScene() {
         <Arrow />
         <F>CH3COCH2CO2Et</F>
       </Text>
-      <Text x={960} y={345} size={30} anchor="middle" color={colors.gray} opacity={strip}>
+      <Text
+        x={960}
+        y={345}
+        size={30}
+        anchor="middle"
+        color={colors.gray}
+        opacity={strip}
+      >
         1 equivalent NaOEt · ethyl acetate to ethyl acetoacetate
       </Text>
-      <StepPanel left={P1} {...PANEL} step={1} title="Enolate forms" opacity={panelOne} />
-      <StepPanel left={P2} {...PANEL} step={2} title="Enolate attacks ester" opacity={panelTwo} />
-      <StepPanel left={P3} {...PANEL} step={3} title="Ethoxide leaves" opacity={panelThree} />
+      <StepPanel
+        left={P1}
+        {...PANEL}
+        step={1}
+        title="Enolate forms"
+        opacity={panelOne}
+      />
+      <StepPanel
+        left={P2}
+        {...PANEL}
+        step={2}
+        title="Enolate attacks ester"
+        opacity={panelTwo}
+      />
+      <StepPanel
+        left={P3}
+        {...PANEL}
+        step={3}
+        title="Ethoxide leaves"
+        opacity={panelThree}
+      />
       <Canvas>
         <Mol mol={ETHYL_ACETATE} at={acetate} opacity={panelOne} />
-        <SvgText x={P1 + 90} y={TOP + 190} size={40} weight={700} fill={colors.warn} opacity={panelOne}>
+        <SvgText
+          x={P1 + 90}
+          y={TOP + 190}
+          size={40}
+          weight={700}
+          fill={colors.warn}
+          opacity={panelOne}
+        >
           EtO⁻
         </SvgText>
         <CurvedArrow
@@ -79,7 +111,13 @@ export function ClaisenScene() {
           progress={base}
           color={colors.warn}
         />
-        <SvgText x={P1 + 250} y={TOP + 410} size={30} fill={colors.gray} opacity={base}>
+        <SvgText
+          x={P1 + 250}
+          y={TOP + 410}
+          size={30}
+          fill={colors.gray}
+          opacity={base}
+        >
           α-H removed → enolate
         </SvgText>
 
@@ -92,20 +130,40 @@ export function ClaisenScene() {
           progress={attack}
           color={colors.accent}
         />
-        <SvgText x={P2 + 250} y={TOP + 445} size={28} fill={colors.accent} opacity={attack}>
+        <SvgText
+          x={P2 + 250}
+          y={TOP + 445}
+          size={28}
+          fill={colors.accent}
+          opacity={attack}
+        >
           new C–C bond
         </SvgText>
 
         <Mol mol={ACETOACETATE} at={ketoEster} opacity={panelThree} />
-        <SvgText x={ethoxide.x + 40} y={TOP + 410} size={36} weight={700} fill={colors.warn} opacity={leave}>
+        <SvgText
+          x={ethoxide.x + 40}
+          y={TOP + 410}
+          size={36}
+          weight={700}
+          fill={colors.warn}
+          opacity={leave}
+        >
           + EtO⁻
         </SvgText>
-        <SvgText x={P3 + 250} y={TOP + 445} size={28} fill={colors.accent} opacity={product}>
+        <SvgText
+          x={P3 + 250}
+          y={TOP + 445}
+          size={28}
+          fill={colors.accent}
+          opacity={product}
+        >
           β-keto ester
         </SvgText>
       </Canvas>
       <NoteBox opacity={fadeIn(frame, CUES.note)} width={820}>
-        The tetrahedral intermediate expels alkoxide: acyl substitution, unlike the aldol.
+        The tetrahedral intermediate expels alkoxide: acyl substitution, unlike
+        the aldol.
       </NoteBox>
     </AbsoluteFill>
   );

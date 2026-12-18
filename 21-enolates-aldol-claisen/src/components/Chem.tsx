@@ -31,7 +31,12 @@ export type Molecule = {
 };
 
 /** Where a molecule's local origin sits in the frame, with optional scale and horizontal mirroring. */
-export type Placement = { x: number; y: number; scale?: number; flip?: boolean };
+export type Placement = {
+  x: number;
+  y: number;
+  scale?: number;
+  flip?: boolean;
+};
 
 const LABEL_TRIM = 26;
 const BOND_WIDTH = 5;
@@ -133,7 +138,13 @@ type MolProps = {
 };
 
 /** Draws a skeletal structure: bonds first, then heteroatom labels and charges. */
-export function Mol({ mol, at: placement, opacity = 1, highlight, hidden }: MolProps) {
+export function Mol({
+  mol,
+  at: placement,
+  opacity = 1,
+  highlight,
+  hidden,
+}: MolProps) {
   if (opacity <= 0) return null;
   const gone = new Set(hidden ?? []);
   return (
@@ -150,7 +161,9 @@ export function Mol({ mol, at: placement, opacity = 1, highlight, hidden }: MolP
             trimFrom={a.label ? LABEL_TRIM : 0}
             trimTo={b.label ? LABEL_TRIM : 0}
             order={bond.order ?? 1}
-            color={highlight?.[`${bond.a}-${bond.b}`] ?? bond.color ?? colors.text}
+            color={
+              highlight?.[`${bond.a}-${bond.b}`] ?? bond.color ?? colors.text
+            }
             dashed={bond.dashed ?? false}
           />
         );
