@@ -71,13 +71,7 @@ export function DehydrationScene() {
           to={{ x: 700, y: 480 }}
           progress={first}
         />
-        <SvgText
-          x={550}
-          y={440}
-          size={30}
-          fill={colors.gray}
-          opacity={first}
-        >
+        <SvgText x={550} y={440} size={30} fill={colors.gray} opacity={first}>
           base removes α-H
         </SvgText>
         <Mol mol={HYDROXY_ENOLATE} at={ENOLATE} opacity={enolate} />
