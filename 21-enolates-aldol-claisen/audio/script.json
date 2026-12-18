@@ -1,0 +1,69 @@
+{
+  "fps": 30,
+  "leadFrames": 30,
+  "gapFrames": 180,
+  "closingFrames": 30,
+  "minGapSeconds": 3,
+  "maxGapSeconds": 8,
+  "voice": {
+    "id": "af_heart",
+    "speed": 1,
+    "peakDbfs": -3
+  },
+  "pad": {
+    "chordHz": [98, 146.83, 196, 246.94],
+    "peakDbfs": -30,
+    "duckDb": -8,
+    "duckAttackMs": 120,
+    "duckReleaseMs": 600,
+    "fadeInFrames": 60,
+    "fadeOutFrames": 120
+  },
+  "lines": [
+    {
+      "scene": "alpha-acidity",
+      "text": "Here is a puzzle: the hydrogen on a carbon next to a carbonyl is easy to remove. Why? Because the anion left behind can share its charge with oxygen. Compare the p K a values, which are approximate and depend on the solvent. A beta diketone is about nine, an alcohol sixteen, a ketone nineteen, and an ester twenty five. Lower p K a means a stronger acid. So what does that anion look like?",
+      "seconds": 25.43
+    },
+    {
+      "scene": "enolate-resonance",
+      "text": "Remove that alpha hydrogen and you get an enolate. But where does the negative charge live? It is shared: one resonance form puts it on carbon, the other on oxygen. Careful: an enol is the neutral tautomer, while the enolate is the anion. Only alpha hydrogens are acidic this way. Now, if a ketone has two different alpha carbons, which one reacts?",
+      "seconds": 22.52
+    },
+    {
+      "scene": "kinetic-vs-thermodynamic",
+      "text": "Meet L D A. Its conjugate acid has a p K a of thirty six, so it is a very strong base. At minus seventy eight degrees in T H F, it gives the less substituted enolate, the kinetic one, which forms faster. With a weaker base, warmer conditions and a reversible reaction, the more substituted, more stable enolate wins. That is the thermodynamic enolate. So we can steer which enolate forms. What can an enolate actually do?",
+      "seconds": 26.75
+    },
+    {
+      "scene": "aldol-mechanism",
+      "text": "An enolate is a carbon nucleophile, so it can attack a carbonyl. Watch acetaldehyde with sodium hydroxide. Hydroxide removes an alpha hydrogen to make an enolate. The enolate carbon attacks the carbonyl carbon of a second acetaldehyde. Then the alkoxide is protonated. The product is three hydroxybutanal, a beta hydroxy carbonyl with a brand new carbon carbon bond. But why is this reaction called a condensation?",
+      "seconds": 27.8
+    },
+    {
+      "scene": "e1cb-crossed",
+      "text": "Heat the aldol and it loses water. That is a condensation. Base removes an alpha hydrogen to give an enolate, and the enolate expels hydroxide. This is the E one c B mechanism, and it gives but two enal, a conjugated enone. Careful: ketone aldol reactions favor the reactants, so dehydration is what rescues the yield. And in a crossed aldol there are four products, unless one partner has no alpha hydrogens, or is a much better donor. Can esters play this game too?",
+      "seconds": 27.23
+    },
+    {
+      "scene": "claisen",
+      "text": "They can, in the Claisen condensation. Take ethyl acetate with one equivalent of sodium ethoxide. Ethoxide makes an enolate. The enolate attacks a second ester. And this time the tetrahedral intermediate expels ethoxide, which is an acyl substitution, unlike the aldol. The product is ethyl acetoacetate, a beta keto ester. But why exactly one equivalent of base?",
+      "seconds": 25.82
+    },
+    {
+      "scene": "full-equivalent",
+      "text": "Here is the catch. The starting ester has a p K a near twenty five. The beta keto ester product has a p K a of about eleven, so ethoxide deprotonates it as soon as it forms. That pulls the equilibrium toward the product. So a full equivalent of base is required, not a catalytic amount. Where does nature use these reactions?",
+      "seconds": 21.75
+    },
+    {
+      "scene": "biology-hooks",
+      "text": "Everywhere. In glycolysis, aldolase cleaves fructose one six bisphosphate in a retro aldol reaction. And your fatty acids are built by repeated Claisen type condensations, which is why they have even carbon counts. Same arrows, inside you. So what should you remember?",
+      "seconds": 18.18
+    },
+    {
+      "scene": "key-takeaways",
+      "text": "Three ideas. Alpha hydrogens are acidic because the enolate is resonance stabilized. Enolates attack carbonyls: aldehydes and ketones give aldols, and esters give Claisen products. And the Claisen needs a full equivalent of base, because the product is the more acidic one.",
+      "seconds": 18.82
+    }
+  ]
+}

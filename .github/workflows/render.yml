@@ -25,6 +25,7 @@ on:
           - 14-gases-solutions-colligative-properties
           - 19-kinetics-rate-laws-mechanisms-catalysis
           - 20-nuclear-chemistry-decay-modes-half-life
+          - 21-enolates-aldol-claisen
 
 permissions:
   contents: read

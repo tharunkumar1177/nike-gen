@@ -41,6 +41,7 @@
   - [ ] Lesson 17: Nucleophilic Aromatic Substitution & Benzyne
   - [ ] Lesson 18: Organometallic Reagents
 - [ ] Lessons 19–22: carbonyls, carboxylic derivatives, enolates/aldol/Claisen, amines/diazonium
+  - [x] Lesson 21: Enolates, Aldol & Claisen (`21-enolates-aldol-claisen/`, Remotion, ~3.5 min narrated)
 - [ ] Lessons 23–26: pericyclic, rearrangements, redox toolbox, retrosynthesis
   - [ ] Lesson 23: Pericyclic Reactions
   - [ ] Lesson 24: Rearrangements
@@ -51,14 +52,6 @@
 - [ ] Lessons 9–10: d-block oxidation-state maps, f-block & contraction
 - [ ] Lessons 11–15: coordination chemistry, CFT, ligand field/Jahn–Teller, organometallics, complex mechanisms
 - [ ] Lessons 16–20: solid state/band theory, HSAB & non-aqueous, Ellingham/metallurgy, bioinorganic, salt analysis
-
-Each lesson must include: concept statement, hero diagram, step panels, ≥1 worked example, pitfalls box, key-takeaways card.
-
-
-
-## Decisions
-- Depth: layered — core explanation + optional deep-dive per lesson
-- Style: bright textbook — white background, bold color-coded diagrams, crisp sans type
 
 
 
