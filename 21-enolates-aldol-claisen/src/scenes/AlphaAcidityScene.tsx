@@ -85,8 +85,8 @@ export function AlphaAcidityScene() {
           cx={hydrogen.x}
           cy={hydrogen.y}
           r={34}
-          fill={colors.warnFill}
-          opacity={tags * 0.9}
+          fill="none"
+          opacity={tags}
           stroke={colors.warn}
           strokeWidth={3}
         />

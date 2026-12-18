@@ -98,8 +98,8 @@ export function EnolateResonanceScene() {
         />
         <CurvedArrow
           from={{ x: cO.x + 10, y: cO.y }}
-          to={{ x: oxygen.x + 32, y: oxygen.y - 8 }}
-          bend={-45}
+          to={{ x: oxygen.x + 40, y: oxygen.y + 16 }}
+          bend={45}
           progress={arrowO}
           color={colors.oxy}
         />

@@ -71,7 +71,13 @@ export function DehydrationScene() {
           to={{ x: 700, y: 480 }}
           progress={first}
         />
-        <SvgText x={550} y={440} size={30} fill={colors.gray} opacity={first}>
+        <SvgText
+          x={550}
+          y={440}
+          size={30}
+          fill={colors.gray}
+          opacity={first}
+        >
           base removes α-H
         </SvgText>
         <Mol mol={HYDROXY_ENOLATE} at={ENOLATE} opacity={enolate} />
@@ -84,8 +90,8 @@ export function DehydrationScene() {
         />
         <CurvedArrow
           from={{ x: lossStart.x + 8, y: lossStart.y }}
-          to={{ x: hydroxide.x + 34, y: hydroxide.y + 12 }}
-          bend={-30}
+          to={{ x: hydroxide.x + 62, y: hydroxide.y - 4 }}
+          bend={35}
           progress={arrowTwo}
           color={colors.warn}
         />

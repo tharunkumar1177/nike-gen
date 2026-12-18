@@ -47,13 +47,13 @@ export function AldolScene() {
 
   const enolate = {
     x: P2 + 150,
-    y: TOP + 420,
+    y: TOP + 350,
     scale: 1.1,
     flip: true,
   } as const;
   const aldehyde = {
     x: P2 + 330,
-    y: TOP + 270,
+    y: TOP + 220,
     scale: 1.1,
     flip: true,
   } as const;
@@ -164,7 +164,7 @@ export function AldolScene() {
         <circle
           cx={newBond.x + 45}
           cy={newBond.y + 26}
-          r={26 + 10 * Math.sin(Math.PI * pulse)}
+          r={34 + 10 * Math.sin(Math.PI * pulse)}
           fill="none"
           stroke={colors.accent}
           strokeWidth={4}
