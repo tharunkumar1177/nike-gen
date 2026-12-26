@@ -164,7 +164,7 @@ Total about 585 narration words, about 235 s.
 - [x] Scope and folder
 - [x] Research brief (URLs unverified; check before build)
 - [x] Storyboard
-- [ ] Frame-by-frame plan per scene (1-9)
-- [ ] Build
+- [x] Frame-by-frame plan per scene (1-9), delivered by the designer and implemented with narration-synced cues
+- [x] Build (first pass; verify in CI)
 - [ ] CI verification
 - [ ] PR merged
