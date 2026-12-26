@@ -22,13 +22,21 @@ const CUES = {
   chiral: cue(SCENE, "A chiral nitrogen"),
 };
 
-const STRIP = [
-  { formula: "NH3", label: "ammonia", at: CUES.swap },
-  { formula: "RNH2", label: "1°", at: CUES.degree },
-  { formula: "R2NH", label: "2°", at: CUES.degree + 25 },
-  { formula: "R3N", label: "3°", at: CUES.degree + 50 },
-  { formula: "R4N+", label: "quaternary", at: CUES.degree + 75 },
-] as const;
+const STRIP: { formula: ReactNode; label: string; at: number }[] = [
+  { formula: <F>NH3</F>, label: "ammonia", at: CUES.swap },
+  { formula: <F>RNH2</F>, label: "1°", at: CUES.degree },
+  { formula: <F>R2NH</F>, label: "2°", at: CUES.degree + 25 },
+  { formula: <F>R3N</F>, label: "3°", at: CUES.degree + 50 },
+  {
+    formula: (
+      <>
+        R<Sup>4</Sup>N<Sup>+</Sup>
+      </>
+    ),
+    label: "quaternary",
+    at: CUES.degree + 75,
+  },
+];
 
 /** Pyramid vertices (local x, local y) around the nitrogen apex at (0, -60). */
 const HYDROGENS = [
