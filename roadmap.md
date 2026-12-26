@@ -41,7 +41,7 @@
   - [ ] Lesson 17: Nucleophilic Aromatic Substitution & Benzyne
   - [ ] Lesson 18: Organometallic Reagents
 - [ ] Lessons 19–22: carbonyls, carboxylic derivatives, enolates/aldol/Claisen, amines/diazonium
-  - [ ] Lesson 22: Amines & Diazonium Salts (`22-amines-diazonium-salts/`, Remotion, in progress)
+  - [x] Lesson 22: Amines & Diazonium Salts (`22-amines-diazonium-salts/`, Remotion, ~257 s narrated)
 - [ ] Lessons 23–26: pericyclic, rearrangements, redox toolbox, retrosynthesis
   - [ ] Lesson 23: Pericyclic Reactions
   - [ ] Lesson 24: Rearrangements

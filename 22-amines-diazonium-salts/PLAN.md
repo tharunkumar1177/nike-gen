@@ -23,7 +23,7 @@ Organic Chemistry, Lesson 22.
 
 Concept: an amine is ammonia with carbon groups on nitrogen; its lone pair makes it both a base and a nucleophile. Alkylamines are stronger bases than ammonia (conjugate-acid pKaH about 10-11 vs 9.3); arylamines are about a million times weaker (anilinium pKaH about 4.6) because the lone pair is delocalised into the ring. Direct SN2 alkylation of ammonia over-alkylates, so primary amines are made by Gabriel synthesis, by reduction of nitriles, amides or nitro compounds, or by reductive amination. Heating a quaternary ammonium hydroxide gives the least-substituted alkene (Hofmann elimination). Cold nitrous acid (0-5 C) converts primary arylamines into arenediazonium salts, a hub intermediate that swaps N2 for Cl, Br, CN (Sandmeyer), I, F (Schiemann), OH or H, and couples with activated rings to give coloured azo compounds (azo dyes).
 
-Verification note: the researcher could not live-fetch URLs; all URLs and values below are unverified against the live pages. Check each OpenStax slug and value before it appears on screen.
+Verification note (still open): the researcher could not live-fetch URLs; all URLs and values below are unverified against the live pages. Check each OpenStax slug and value before it appears on screen.
 
 ### Definitions (sourced)
 
@@ -165,6 +165,6 @@ Total about 585 narration words, about 235 s.
 - [x] Research brief (URLs unverified; check before build)
 - [x] Storyboard
 - [x] Frame-by-frame plan per scene (1-9), delivered by the designer and implemented with narration-synced cues
-- [x] Build (first pass; verify in CI)
-- [ ] CI verification
-- [ ] PR merged
+- [x] Build
+- [x] CI verification: green; stills reviewed against the storyboard (label trimming, caption collisions and chip overlaps fixed)
+- [x] PR opened
