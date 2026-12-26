@@ -124,13 +124,47 @@ Compression note for the designer: items 5-8 fit one "four routes to amines" pan
 
 ## Design plan
 
-Status: pending (designer; needs the brief first).
+Status: storyboard approved by orchestrator; frame-by-frame plans pending, one scene at a time.
+
+Decisions: gap between scenes 5 s; p-nitroaniline bar omitted from scene 3 (fewer unverified numbers).
+
+Style: white bg, IBM Plex Sans (Latin+Greek), 100 px safe margin, title 70 px bold #1C1C1E at (128, 114), no rules; content band y 240-980. Body 48 / label 32 / Note 28. Note box (100, 880) 640x100, fill #FFFBEB, 2 px #FDE68A, radius 16, text #92400E. Takeaways card (360, 240) 1200x640, 2 px #E5E7EB, radius 24, soft shadow. Colour never carries meaning alone (text tags). Scene = TTS clip + 5 s gap; 30-frame crossfades; drop-ins 18 frames ease-out, arrows draw 20 frames. Final durations are set from measured Kokoro durations in CI.
+
+### Colour legend
+
+| Token | Hex | Role |
+| --- | --- | --- |
+| ink | #1C1C1E | C skeletons, bonds, text |
+| gray | #6B7280 | captions, reagents/conditions |
+| nitro | #2563EB | N atoms, lone pair, amine nucleophile, pKaH bars |
+| oxy | #DC2626 | O atoms, negative charge |
+| elec | #7C3AED | electrophiles (NO+, alkyl-halide C, carbonyl C) |
+| warn | #B45309 | leaving groups (N2, NR3, H2O), delta tags, heat |
+
+### Hero diagram (scene 8)
+
+Benzenediazonium ion centred at (960, 560) in a light circle: ring in ink, -N#N+ in nitro blue. Seven arrows radiate to product chips Ar-Cl, Ar-Br, Ar-CN, Ar-I, Ar-F, Ar-OH, Ar-H, each captioned with its reagent and an amber "N2 leaves" bubble; an eighth branch shows azo coupling to an orange Ar-N=N-Ar' swatch. Arrows draw on staggered, 20 frames each.
+
+### Storyboard (about 235 s)
+
+1. `what-is-an-amine`, "Ammonia with Carbon Groups", 24 s. Narration: "Swap one hydrogen of ammonia for a carbon group and you have an amine. Degree counts carbon groups on nitrogen: one, two, three. So tert-butylamine, despite its tertiary carbon, is a primary amine. And that nitrogen pyramid never rests: it flips inside out about ten to the eleventh times a second. A chiral nitrogen can never be caught." On screen: concept statement card; NH3, RNH2, R2NH, R3N, R4N+ strip; tert-butylamine tagged 1 degree; inversion animation. Facts: classification, inversion hook.
+2. `basicity-score`, "Keeping Score: pKaH", 25 s. Narration: "That lone pair makes every amine a base, and the score is p K a H, the p K a of the conjugate acid. Higher means stronger base. Alkylamines, around ten to eleven, beat ammonia at nine point three: alkyl groups stabilise the ammonium ion. But the order is not simple: trimethylamine dips below dimethylamine. Solvation matters too." On screen: pKaH bar chart (NH3 9.3, MeNH2 10.6, Me2NH 10.7, Me3N 9.8, cyclohexylamine 10.6), "higher = stronger base", caption "approximate, in water".
+3. `aniline-vs-cyclohexylamine`, "Same NH2, a Million-Fold Gap", 27 s. Narration: "Put the same amino group on a benzene ring and the score collapses: aniline, four point six, against cyclohexylamine, ten point six, a million-fold gap in base strength. Aniline's lone pair is delocalised into the ring's pi system, less available for protons. Amides go further: the carbonyl ties the lone pair up, p K a H about minus zero point five. Amides are not basic amines." On screen: aniline with resonance arrows vs cyclohexylamine; 4.6 vs 10.6 bars, "x10^6" tag; acetamide "-0.5, protonates on O" chip.
+4. `base-or-nucleophile`, "If It Grabs Protons, Can It Grab Carbons?", 21 s. Narration: "A base grabs protons. Can the same lone pair grab carbon? Yes, then it is a nucleophile. Basicity is proton affinity at equilibrium; nucleophilicity is the rate of attack at carbon. One pair, two jobs, and the second job is where the trouble starts." On screen: split panel, N to H+ equilibrium vs curved arrow N to CH3-Br.
+5. `four-routes-to-amines`, "Four Routes to a Primary Amine", 29 s. Narration: "Alkylate ammonia and the product keeps reacting, because it is nucleophilic too, on to secondary, tertiary, quaternary. So we tie ammonia's hands, four ways. Gabriel: phthalimide is alkylated exactly once, then releases a pure primary amine. Reduction: lithium aluminium hydride turns nitriles and amides into amines; hydrogen over platinum turns nitro compounds into arylamines. Reductive amination: a carbonyl plus ammonia, reduced in the same pot by sodium cyanoborohydride." On screen: over-alkylation chain; four step panels (x 100/540/980/1420): Gabriel, LiAlH4 on nitrile/amide, H2/Pt on ArNO2, C=O + NH3 with NaBH3CN.
+6. `hofmann-elimination`, "Breaking Zaitsev on Purpose", 26 s. Narration: "What if we over-alkylate on purpose, then heat? Exhaustive methylation, silver oxide swaps iodide for hydroxide, and heat drives an E two elimination. The bulky ammonium group leaves and takes the least hindered beta hydrogen, so the least-substituted alkene wins. Butan-two-amine gives but-one-ene, not but-two-ene: Hofmann's rule, the opposite of Zaitsev." On screen: three step panels (excess CH3I; Ag2O/H2O; heat); but-1-ene major / but-2-ene minor. Note box: Hofmann elimination is not the Hofmann rearrangement.
+7. `diazotization`, "The Best Leaving Group in Chemistry", 27 s. Narration: "Now make the amino group the best leaving group in chemistry: nitrogen gas, which never comes back. Ice-cold sodium nitrite and hydrochloric acid, zero to five degrees, generate the nitrosonium ion. The amine nitrogen attacks, protons shuffle, water leaves, and aniline becomes a benzenediazonium salt. Keep it cold: alkyl diazonium salts lose nitrogen instantly; aryl ones survive only near freezing." On screen: mechanism strip HONO + H+ to NO+, N attack, proton shuffles, H2O leaves; ArN2+ Cl-; "0-5 C" tag.
+8. `diazonium-hub`, "One Salt, Seven Exits", 30 s (hero). Narration: "One salt, seven exits. Cuprous chloride, bromide, or cyanide swaps nitrogen for chlorine, bromine, or a nitrile: Sandmeyer. Potassium iodide needs no copper. Tetrafluoroborate, then heat, gives fluorine: Schiemann. Warm aqueous acid gives a phenol; hypophosphorous acid deletes the group entirely. And the diazonium ion is a weak electrophile: couple it with an activated ring and two rings share one long conjugated system, colour on demand: the azo dyes." On screen: hero hub. Note box: not SN1/SN2 on the ring; Sandmeyer needs Cu(I), KI is the exception.
+9. `benzene-to-phenol`, "Why Four Steps, Not One?", 26 s (worked example + takeaways). Narration: "Benzene cannot be hydroxylated directly, so: nitrate, nitric and sulfuric acid give nitrobenzene. Reduce, hydrogen over platinum gives aniline. Diazotize, cold sodium nitrite and acid give the diazonium salt. Hydrolyze, warm water gives phenol and nitrogen gas. The amino group is installed, used, then deleted. Remember: degree counts carbons on nitrogen; p K a H keeps the score; aniline's lone pair hides in the ring; one cold diazonium salt opens seven doors." On screen: four step panels with reagents above arrows and an N2 bubble; then takeaways card, 4 bullets every 1.5 s.
+
+Total about 585 narration words, about 235 s.
 
 ## Status
 
 - [x] Scope and folder
 - [x] Research brief (URLs unverified; check before build)
-- [ ] Design plan
+- [x] Storyboard
+- [ ] Frame-by-frame plan per scene (1-9)
 - [ ] Build
 - [ ] CI verification
 - [ ] PR merged
