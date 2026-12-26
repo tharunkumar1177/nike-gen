@@ -23,47 +23,47 @@
     {
       "scene": "what-is-an-amine",
       "text": "Swap one hydrogen of ammonia for a carbon group and you have an amine. Degree counts carbon groups on nitrogen: one, two, three. So tert butyl amine, despite its tertiary carbon, is a primary amine. And that nitrogen pyramid never rests: it flips inside out about ten to the eleventh times a second. A chiral nitrogen can never be caught.",
-      "seconds": 22.64
+      "seconds": 22.85
     },
     {
       "scene": "basicity-score",
       "text": "That lone pair makes every amine a base, and the score is p K a H, the p K a of the conjugate acid. Higher means stronger base. Alkylamines, around ten to eleven, beat ammonia at nine point three: alkyl groups stabilise the ammonium ion. But the order is not simple: trimethylamine dips below dimethylamine. Solvation matters too.",
-      "seconds": 21.89
+      "seconds": 23.13
     },
     {
       "scene": "aniline-vs-cyclohexylamine",
       "text": "Put the same amino group on a benzene ring and the score collapses: aniline, four point six, against cyclohexylamine, ten point six, a million-fold gap in base strength. Aniline's lone pair is delocalised into the ring's pi system, less available for protons. Amides go further: the carbonyl ties the lone pair up, p K a H about minus zero point five. Amides are not basic amines.",
-      "seconds": 24.91
+      "seconds": 25.88
     },
     {
       "scene": "base-or-nucleophile",
       "text": "A base grabs protons. Can the same lone pair grab carbon? Yes, then it is a nucleophile. Basicity is proton affinity at equilibrium; nucleophilicity is the rate of attack at carbon. One pair, two jobs, and the second job is where the trouble starts.",
-      "seconds": 16.6
+      "seconds": 17.82
     },
     {
       "scene": "four-routes-to-amines",
       "text": "Alkylate ammonia and the product keeps reacting, because it is nucleophilic too, on to secondary, tertiary, quaternary. So we tie ammonia's hands, four ways. Gabriel: phthalimide is alkylated exactly once, then releases a pure primary amine. Reduction: lithium aluminium hydride turns nitriles and amides into amines; hydrogen over platinum turns nitro compounds into arylamines. Reductive amination: a carbonyl plus ammonia, reduced in the same pot by sodium cyanoborohydride.",
-      "seconds": 25.66
+      "seconds": 28.48
     },
     {
       "scene": "hofmann-elimination",
       "text": "What if we over-alkylate on purpose, then heat? Exhaustive methylation, silver oxide swaps iodide for hydroxide, and heat drives an E two elimination. The bulky ammonium group leaves and takes the least hindered beta hydrogen, so the least-substituted alkene wins. Butan-two-amine gives but-one-ene, not but-two-ene: Hofmann's rule, the opposite of Zaitsev.",
-      "seconds": 19.25
+      "seconds": 23.55
     },
     {
       "scene": "diazotization",
       "text": "Now make the amino group the best leaving group in chemistry: nitrogen gas, which never comes back. Ice-cold sodium nitrite and hydrochloric acid, zero to five degrees, generate the nitrosonium ion. The amine nitrogen attacks, protons shuffle, water leaves, and aniline becomes a benzenediazonium salt. Keep it cold: alkyl diazonium salts lose nitrogen instantly; aryl ones survive only near freezing.",
-      "seconds": 22.64
+      "seconds": 27.38
     },
     {
       "scene": "diazonium-hub",
       "text": "One salt, seven exits. Cuprous chloride, bromide, or cyanide swaps nitrogen for chlorine, bromine, or a nitrile: Sandmeyer. Potassium iodide needs no copper. Tetrafluoroborate, then heat, gives fluorine: Schiemann. Warm aqueous acid gives a phenol; hypophosphorous acid deletes the group entirely. And the diazonium ion is a weak electrophile: couple it with an activated ring and two rings share one long conjugated system, colour on demand: the azo dyes.",
-      "seconds": 26.04
+      "seconds": 28.15
     },
     {
       "scene": "benzene-to-phenol",
       "text": "Benzene cannot be hydroxylated directly, so: nitrate, nitric and sulfuric acid give nitrobenzene. Reduce, hydrogen over platinum gives aniline. Diazotize, cold sodium nitrite and acid give the diazonium salt. Hydrolyze, warm water gives phenol and nitrogen gas. The amino group is installed, used, then deleted. Remember: degree counts carbons on nitrogen; p K a H keeps the score; aniline's lone pair hides in the ring; one cold diazonium salt opens seven doors.",
-      "seconds": 27.17
+      "seconds": 28.2
     }
   ]
 }
