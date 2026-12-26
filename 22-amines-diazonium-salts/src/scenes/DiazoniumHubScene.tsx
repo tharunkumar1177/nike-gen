@@ -124,9 +124,13 @@ export function DiazoniumHubScene() {
       {EXITS.map((exit) => {
         const arrowStart = onHub(exit.x, exit.y);
         const arrowEnd = onChip(exit);
-        const midX = (arrowStart.x + arrowEnd.x) / 2;
-        const midY = (arrowStart.y + arrowEnd.y) / 2;
+        const dx = arrowEnd.x - arrowStart.x;
+        const dy = arrowEnd.y - arrowStart.y;
+        const length = Math.hypot(dx, dy);
+        const side = dx > 0 ? -1 : 1;
         const bottom = exit.y > 800;
+        const midX = arrowStart.x + dx * 0.55 + (-dy / length) * 34 * side;
+        const midY = arrowStart.y + dy * 0.55 + (dx / length) * 34 * side;
         return (
           <div key={exit.chip}>
             <Chip
@@ -141,8 +145,8 @@ export function DiazoniumHubScene() {
               {exit.chip}
             </Chip>
             <Text
-              x={bottom ? midX + 20 : midX}
-              y={bottom ? midY : midY - 26}
+              x={bottom ? arrowStart.x + 24 : midX}
+              y={bottom ? arrowStart.y + dy * 0.5 : midY}
               size={type.note}
               color={colors.gray}
               anchor={bottom ? "start" : "middle"}
@@ -167,8 +171,8 @@ export function DiazoniumHubScene() {
         Ar–N=N–Ar'
       </Chip>
       <Text
-        x={1000}
-        y={420}
+        x={1140}
+        y={295}
         size={type.note}
         color={colors.elec}
         opacity={fadeIn(frame, CUES.azo + 20)}
@@ -186,8 +190,8 @@ export function DiazoniumHubScene() {
         Sandmeyer: Cu(I)
       </Text>
       <Text
-        x={1500}
-        y={250}
+        x={1560}
+        y={230}
         size={type.note}
         color={colors.warn}
         anchor="middle"

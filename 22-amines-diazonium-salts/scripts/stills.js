@@ -11,6 +11,11 @@ const { spans, closing } = layout(script);
 
 // The last fully built frame of each scene, before its outgoing crossfade.
 const FRAMES = [...spans, closing].map(({ to }) => to - 30);
+// The worked example's four-step panels are replaced by the takeaways card, so also capture them mid-scene.
+const worked = spans.at(-1);
+if (worked) {
+  FRAMES.push(worked.from + Math.round((worked.to - worked.from) * 0.55));
+}
 
 mkdirSync("out/stills", { recursive: true });
 for (const frame of FRAMES) {

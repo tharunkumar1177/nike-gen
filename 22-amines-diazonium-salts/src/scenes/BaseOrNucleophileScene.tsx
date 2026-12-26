@@ -136,9 +136,9 @@ export function BaseOrNucleophileScene() {
         Nucleophilicity: the rate of attack at carbon
       </Para>
       <Chip
-        left={500}
+        left={360}
         top={820}
-        width={920}
+        width={1200}
         height={90}
         radius={45}
         fill={colors.warnFill}

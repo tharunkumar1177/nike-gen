@@ -77,9 +77,9 @@ export function DiazotizationScene() {
     <AbsoluteFill>
       <SceneTitle>The Best Leaving Group in Chemistry</SceneTitle>
       <Chip
-        left={1320}
+        left={1400}
         top={120}
-        width={400}
+        width={320}
         height={72}
         radius={36}
         fill={colors.warnFill}

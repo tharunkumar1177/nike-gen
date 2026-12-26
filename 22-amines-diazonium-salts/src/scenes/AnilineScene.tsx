@@ -170,10 +170,11 @@ export function AnilineScene() {
         acetamide
       </Text>
       <Text
-        x={128}
+        x={1792}
         y={290}
         size={type.note}
         color={colors.gray}
+        anchor="end"
         opacity={fadeIn(frame, CUES.put)}
       >
         pKaH approximate, in water

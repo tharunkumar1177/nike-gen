@@ -79,6 +79,21 @@ export function Sup({ children }: { children: ReactNode }) {
 
 /** Renders a formula string, subscripting digits that follow an element symbol: "2 H2O" → 2 H₂O. */
 export function F({ children }: { children: string }) {
+  const segments = children.split(/(?<=[A-Za-z0-9)])\+(?=\W|$)/);
+  return (
+    <>
+      {segments.map((segment, at) => (
+        <span key={at}>
+          {at > 0 ? <Sup>+</Sup> : null}
+          <Subscripts>{segment}</Subscripts>
+        </span>
+      ))}
+    </>
+  );
+}
+
+/** Subscripts every digit run that follows a letter or closing bracket. */
+function Subscripts({ children }: { children: string }) {
   const parts: ReactNode[] = [];
   let last = 0;
   for (const match of children.matchAll(/\d+/g)) {

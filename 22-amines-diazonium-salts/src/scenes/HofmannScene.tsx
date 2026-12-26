@@ -134,7 +134,7 @@ export function HofmannScene() {
       </Canvas>
       <Chip
         left={840}
-        top={740}
+        top={770}
         width={320}
         height={70}
         fill={colors.accentFill}
@@ -147,7 +147,7 @@ export function HofmannScene() {
       </Chip>
       <Chip
         left={1340}
-        top={740}
+        top={770}
         width={320}
         height={70}
         color={colors.gray}

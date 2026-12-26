@@ -127,6 +127,22 @@ function BondLine({
   );
 }
 
+/**
+ * How far a bond must stop short of an atom label so it does not run through the text:
+ * the distance from the label centre to its edge along the bond direction (|ux|, |uy|), plus a gap.
+ */
+function labelTrim(label: string | undefined, ux: number, uy: number) {
+  if (!label) return 0;
+  if (label.trim() === "") return LABEL_TRIM;
+  const digits = (label.match(/\d/g) ?? []).length;
+  const width = (label.length - digits) * 27 + digits * 17;
+  const halfWidth = width / 2;
+  const halfHeight = 26;
+  const alongX = ux > 0.001 ? halfWidth / ux : Infinity;
+  const alongY = uy > 0.001 ? halfHeight / uy : Infinity;
+  return Math.max(LABEL_TRIM, Math.min(alongX, alongY) + 6);
+}
+
 /** Renders a label with every digit run as a subscript, so "NH2" reads as NH₂. */
 function Subscripted({ text, size }: { text: string; size: number }) {
   const drop = size * 0.25;
@@ -176,13 +192,18 @@ export function Mol({
         if (gone.has(bond.a) || gone.has(bond.b)) return null;
         const a = find(mol, bond.a);
         const b = find(mol, bond.b);
+        const start = place(a.x, a.y, placement);
+        const end = place(b.x, b.y, placement);
+        const length = Math.hypot(end.x - start.x, end.y - start.y);
+        const ux = Math.abs(end.x - start.x) / length;
+        const uy = Math.abs(end.y - start.y) / length;
         return (
           <BondLine
             key={`${bond.a}-${bond.b}`}
-            from={place(a.x, a.y, placement)}
-            to={place(b.x, b.y, placement)}
-            trimFrom={a.label ? LABEL_TRIM : 0}
-            trimTo={b.label ? LABEL_TRIM : 0}
+            from={start}
+            to={end}
+            trimFrom={labelTrim(a.label, ux, uy)}
+            trimTo={labelTrim(b.label, ux, uy)}
             order={bond.order ?? 1}
             color={
               highlight?.[`${bond.a}-${bond.b}`] ?? bond.color ?? colors.text
