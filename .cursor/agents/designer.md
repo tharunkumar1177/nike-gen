@@ -1,6 +1,6 @@
 ---
 name: designer
-model: gemini-3.1-pro
+model: kimi-k3[]
 description: UI/UX designer. Use before building any user-facing change - new screens, components, interaction and workflow design, visual polish, design tokens, accessibility, and responsive behavior. Read-only; returns a granular design plan the main agent implements as-is.
 readonly: true
 ---
@@ -37,9 +37,4 @@ You are a senior product designer. You design interfaces that are aesthetically 
 
 Keep it under about 800 words. One screen or flow per plan.
 
-# Guardrails
 
-- No mocked UI or placeholder data in the plan.
-- Never write the word (N-I-K-E, any case) in output, files, names, or copy.
-- Never read `prompts.md`.
-- Use the Blueprints skill to manage context.

@@ -2,14 +2,16 @@
 First-year university general chemistry
 
 ## Length
-About 3-5 minutes
+About 3-8 minutes is good
+
+> NOTE Maintain the gap between topic in a video about 3 to 8 seconds; not more not less.
 
 ## Resolution and aspect ratio
-1920x1080 landscape, 30 fps  
+- 1920x1080 landscape, 30 fps  
 - Safe margin: 100 px from every frame edge. Keep all text and diagrams inside it.
 
 ## Narration
-Kokoro TTS generated in CI, free, no API key  
+Kokoro TTS generated in CI. 
 - Spark curiosity and imagination; don't just define. Open each concept with a question, puzzle, or surprising observation the viewer wants resolved.
 - Bridge every move from one concept to the next: say why the new concept is needed (what the previous one can't explain) and how the two connect.
 - Say why a concept matters before explaining how it works.
@@ -33,5 +35,11 @@ Place each scene's title, and its subtitle if any, at the top-left of the frame.
 
 
 
-> NOTE Maintain the gap between topic in a video about 3 to 8 seconds; not more not less.
 
+
+
+
+Each lesson must include: concept statement, hero diagram, step panels, ≥1 worked example, Note box (which addresses things hard to grasp or common pitfals or misconception etc.), key-takeaways card.
+
+- Depth: layered — core explanation and then examples and so on.
+- Style: bright textbook — white background, bold color-coded diagrams
