@@ -27,10 +27,7 @@ function ringWith(
 ): Molecule {
   const order = aromatic ? 2 : 1;
   return {
-    atoms: [
-      ...RING_ATOMS,
-      { id: "x", x: 0, y: -RING - 80, ...group },
-    ],
+    atoms: [...RING_ATOMS, { id: "x", x: 0, y: -RING - 80, ...group }],
     bonds: [
       { a: "r1", b: "r2", order },
       { a: "r2", b: "r3" },
@@ -53,7 +50,10 @@ export const CYCLOHEXYLAMINE = ringWith(false, {
 });
 
 /** Nitrobenzene. */
-export const NITROBENZENE = ringWith(true, { label: "NO2", color: colors.accent });
+export const NITROBENZENE = ringWith(true, {
+  label: "NO2",
+  color: colors.accent,
+});
 
 /** Benzenediazonium ion. */
 export const DIAZONIUM = ringWith(true, {

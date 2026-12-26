@@ -11,12 +11,7 @@
     "peakDbfs": -3
   },
   "pad": {
-    "chordHz": [
-      98,
-      146.83,
-      196,
-      246.94
-    ],
+    "chordHz": [98, 146.83, 196, 246.94],
     "peakDbfs": -30,
     "duckDb": -8,
     "duckAttackMs": 120,

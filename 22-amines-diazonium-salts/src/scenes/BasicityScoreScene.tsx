@@ -26,10 +26,28 @@ const UNIT = 120;
 
 const BARS = [
   { name: "NH3", value: 9.3, left: 360, color: colors.gray, at: CUES.higher },
-  { name: "MeNH2", value: 10.6, left: 600, color: colors.accent, at: CUES.alkyl },
-  { name: "Me2NH", value: 10.7, left: 840, color: colors.accent, at: CUES.alkyl + 20 },
+  {
+    name: "MeNH2",
+    value: 10.6,
+    left: 600,
+    color: colors.accent,
+    at: CUES.alkyl,
+  },
+  {
+    name: "Me2NH",
+    value: 10.7,
+    left: 840,
+    color: colors.accent,
+    at: CUES.alkyl + 20,
+  },
   { name: "Me3N", value: 9.8, left: 1080, color: colors.warn, at: CUES.order },
-  { name: "Cy-NH2", value: 10.6, left: 1320, color: colors.accent, at: CUES.alkyl + 40 },
+  {
+    name: "Cy-NH2",
+    value: 10.6,
+    left: 1320,
+    color: colors.accent,
+    at: CUES.alkyl + 40,
+  },
 ] as const;
 
 /** Scene 2 component: pKaH definition, the rule and an animated bar chart. */
@@ -85,11 +103,7 @@ export function BasicityScoreScene() {
               anchor="middle"
               opacity={grow}
             >
-              {bar.name === "Cy-NH2" ? (
-                "cyclohexylamine"
-              ) : (
-                <F>{bar.name}</F>
-              )}
+              {bar.name === "Cy-NH2" ? "cyclohexylamine" : <F>{bar.name}</F>}
             </Text>
           </div>
         );

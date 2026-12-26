@@ -157,7 +157,8 @@ export function AnilineScene() {
         size={type.note}
         opacity={fadeIn(frame, CUES.closing)}
       >
-        Acetamide: pKaH about −0.5, protonates on O. Amides are not basic amines.
+        Acetamide: pKaH about −0.5, protonates on O. Amides are not basic
+        amines.
       </Chip>
       <Text
         x={400}

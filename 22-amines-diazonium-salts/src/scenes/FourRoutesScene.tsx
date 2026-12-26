@@ -45,11 +45,7 @@ export function FourRoutesScene() {
     {
       title: "Gabriel",
       at: CUES.gabriel,
-      lines: [
-        "Phthalimide + KOH",
-        "one SN2 with R–X",
-        "hydrolysis frees RNH2",
-      ],
+      lines: ["Phthalimide + KOH", "one SN2 with R–X", "hydrolysis frees RNH2"],
     },
     {
       title: "Reduce",

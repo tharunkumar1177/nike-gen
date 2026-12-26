@@ -41,7 +41,13 @@ const EXITS: readonly Exit[] = [
   { chip: "Ar–Br", reagent: "CuBr", x: 280, y: 540, at: CUES.bromide },
   { chip: "Ar–CN", reagent: "CuCN", x: 280, y: 740, at: CUES.cyanide },
   { chip: "Ar–I", reagent: "KI, no copper", x: 1640, y: 340, at: CUES.iodide },
-  { chip: "Ar–F", reagent: "HBF4, then heat", x: 1640, y: 540, at: CUES.fluorine },
+  {
+    chip: "Ar–F",
+    reagent: "HBF4, then heat",
+    x: 1640,
+    y: 540,
+    at: CUES.fluorine,
+  },
   { chip: "Ar–OH", reagent: "H2O, H+, warm", x: 1640, y: 740, at: CUES.phenol },
   { chip: "Ar–H", reagent: "H3PO2", x: 960, y: 830, at: CUES.hydride },
 ];

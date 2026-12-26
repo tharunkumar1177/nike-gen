@@ -58,7 +58,10 @@ const STEPS = [
 
 const TAKEAWAYS = [
   { text: "Amine degree counts carbon groups on nitrogen.", at: CUES.remember },
-  { text: "pKaH keeps the score: higher means stronger base.", at: CUES.second },
+  {
+    text: "pKaH keeps the score: higher means stronger base.",
+    at: CUES.second,
+  },
   { text: "Aniline's lone pair hides in the ring.", at: CUES.third },
   { text: "One cold diazonium salt opens seven doors.", at: CUES.fourth },
 ] as const;
@@ -167,7 +170,9 @@ export function BenzeneToPhenolScene() {
             color: colors.text,
           }}
         >
-          <div style={{ fontSize: type.body, fontWeight: 700, marginBottom: 40 }}>
+          <div
+            style={{ fontSize: type.body, fontWeight: 700, marginBottom: 40 }}
+          >
             Key takeaways
           </div>
           {TAKEAWAYS.map((item, index) => {

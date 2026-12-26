@@ -80,7 +80,8 @@ export function WhatIsAnAmineScene() {
             </span>
           </span>
         </Chip>
-      ))}      <Canvas>
+      ))}{" "}
+      <Canvas>
         <Mol
           mol={TERT_BUTYLAMINE}
           at={{ x: 480, y: 760, scale: 1.1 }}
@@ -134,13 +135,7 @@ export function WhatIsAnAmineScene() {
           fill={colors.accent}
           opacity={shown}
         />
-        <circle
-          cx={apex.x}
-          cy={apex.y}
-          r={26}
-          fill="#FFFFFF"
-          opacity={shown}
-        />
+        <circle cx={apex.x} cy={apex.y} r={26} fill="#FFFFFF" opacity={shown} />
         <SvgText
           x={apex.x}
           y={apex.y}

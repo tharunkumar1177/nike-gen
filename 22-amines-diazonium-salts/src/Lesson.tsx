@@ -18,8 +18,16 @@ import { WhatIsAnAmineScene } from "./scenes/WhatIsAnAmineScene";
 import { CLOSING, colors, SCENES, type NarratedScene } from "./theme";
 
 const STEPS: { id: NarratedScene; name: string; scene: ReactNode }[] = [
-  { id: "what-is-an-amine", name: "What is an amine", scene: <WhatIsAnAmineScene /> },
-  { id: "basicity-score", name: "Basicity score", scene: <BasicityScoreScene /> },
+  {
+    id: "what-is-an-amine",
+    name: "What is an amine",
+    scene: <WhatIsAnAmineScene />,
+  },
+  {
+    id: "basicity-score",
+    name: "Basicity score",
+    scene: <BasicityScoreScene />,
+  },
   {
     id: "aniline-vs-cyclohexylamine",
     name: "Aniline vs cyclohexylamine",
@@ -35,7 +43,11 @@ const STEPS: { id: NarratedScene; name: string; scene: ReactNode }[] = [
     name: "Four routes to amines",
     scene: <FourRoutesScene />,
   },
-  { id: "hofmann-elimination", name: "Hofmann elimination", scene: <HofmannScene /> },
+  {
+    id: "hofmann-elimination",
+    name: "Hofmann elimination",
+    scene: <HofmannScene />,
+  },
   { id: "diazotization", name: "Diazotization", scene: <DiazotizationScene /> },
   { id: "diazonium-hub", name: "Diazonium hub", scene: <DiazoniumHubScene /> },
   {
